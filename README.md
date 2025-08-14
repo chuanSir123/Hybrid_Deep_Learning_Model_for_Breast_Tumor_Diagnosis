@@ -1,2 +1,3 @@
 # Hybrid_Deep_Learning_Model_for_Breast_Tumor_Diagnosis
 A Hybrid CNN-Transformer Deep Learning Model for Differentiating Benign and Malignant Breast Tumors Using Multi-View Ultrasound Images
+This study introduces a computer-aided diagnosis (CAD) system that emulates a clinician's multi-view diagnostic process. We developed a novel hybrid deep learning model that integrates a Convolutional Neural Network (CNN) with a Transformer architecture. The model uses a pretrained EfficientNetV2 to extract spatial features from multiple, unordered ultrasound images of a single lesion. These features are then processed by a Transformer encoder, whose self-attention mechanism globally models and fuses their intrinsic correlations.
